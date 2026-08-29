@@ -1,0 +1,5 @@
+# Nixpacks configuration for Railway deployment
+# Installs system libraries required by Bedrock Dedicated Server
+
+[phases.setup]
+aptPkgs = ["libcurl4-openssl-dev", "zlib1g", "libstdc++6", "libgcc-s1", "ca-certificates"]
